@@ -113,7 +113,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 // Detener música y retrasarla al origen
                 if (surpriseAudio) {
                     surpriseAudio.pause();
-                    surpriseAudio.currentTime = 127;
+                    surpriseAudio.currentTime = 128;
                 }
 
                 // Ocultar flores y devolverlas a su estado inicial de "pausa"
