@@ -128,8 +128,8 @@ document.addEventListener("DOMContentLoaded", () => {
                     flowersDiv.style.animation = null;
                 }
 
-                // Devolver el contenido principal a la vida
-                mainContentWrapper.style.display = "flex";
+                // Devolver el contenido principal a la vida restaurando su display original (block)
+                mainContentWrapper.style.display = "";
 
                 // Un micro-delay para que el display formatee y la transición funcione
                 setTimeout(() => {
